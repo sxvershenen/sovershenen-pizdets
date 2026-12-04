@@ -1,8 +1,8 @@
 # Sovershenen Pizdets
 
-**v4 · Build 4.005** · SIL Open Font License 1.1
+**v4 · Build 4.006** · SIL Open Font License 1.1
 
-[Скачать TTF для установки](https://github.com/sxvershenen/sovershenen-pizdets/releases/download/v4.005/SovershenenPizdetsV4.ttf) · [Скачать WOFF2 для сайта](https://github.com/sxvershenen/sovershenen-pizdets/releases/download/v4.005/SovershenenPizdetsV4.woff2) · [Скачать статические OTF, TTF и WOFF2](https://github.com/sxvershenen/sovershenen-pizdets/releases/download/v4.005/SovershenenPizdetsV4-Static.zip) · [Описание релиза v4](https://github.com/sxvershenen/sovershenen-pizdets/releases/tag/v4.005)
+[Скачать TTF для установки](https://github.com/sxvershenen/sovershenen-pizdets/releases/download/v4.006/SovershenenPizdetsV4.ttf) · [Скачать WOFF2 для сайта](https://github.com/sxvershenen/sovershenen-pizdets/releases/download/v4.006/SovershenenPizdetsV4.woff2) · [Скачать статические OTF, TTF и WOFF2](https://github.com/sxvershenen/sovershenen-pizdets/releases/download/v4.006/SovershenenPizdetsV4-Static.zip) · [Описание релиза v4](https://github.com/sxvershenen/sovershenen-pizdets/releases/tag/v4.006)
 
 **RU.** Квадратный гротеск на базе [Saira](https://github.com/Omnibus-Type/Saira) (Héctor Gatti, Omnibus-Type), которая распространяется под свободной лицензией SIL Open Font License 1.1. Добавлена полная кириллица (RU, UA, BY), перерисованы буквы и цифры, пересобраны метрики, веса и кернинг. Подходит для интерфейсов, навигации и техники.
 
@@ -10,13 +10,13 @@
 
 > Шрифт, возможно, будет обновляться, но это не обещание. / The font may get updates, but no promises.
 
-[Плейграунд для локального сравнения](playground/index.html) · [Скачать архив плейграунда](https://github.com/sxvershenen/sovershenen-pizdets/releases/download/v4.005/SovershenenPizdetsV4-Playground.zip)
+[Сравнение G, Ы, Ь, Б и Ъ](playground/cap-bars.html) · [Лаборатория букв и цифр](playground/index.html) · [Скачать архив плейграунда](https://github.com/sxvershenen/sovershenen-pizdets/releases/download/v4.006/SovershenenPizdetsV4-Playground.zip)
 
 ## Установка / Installation
 
 В меню шрифтов семейство называется **Sovershenen Pizdets**. При обновлении с 3.17 выберите замену установленного шрифта. / Install the variable TTF and replace the previous version when prompted.
 
-[v4 · сборка 4.005](fonts/v4/) · [3.17 · архив](fonts/v3.17/)
+[v4 · сборка 4.006](fonts/v4/) · [3.17 · архив](fonts/v3.17/)
 
 | Версия | Вариативный TTF | Статические OTF | Статические TTF | WOFF2 для сайта |
 |---|---|---|---|---|
