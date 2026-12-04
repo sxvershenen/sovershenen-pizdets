@@ -10,8 +10,6 @@
 
 > Шрифт, возможно, будет обновляться, но это не обещание. / The font may get updates, but no promises.
 
-[Сравнение G, Ы, Ь, Б и Ъ](playground/cap-bars.html) · [Лаборатория букв и цифр](playground/index.html) · [Скачать архив плейграунда](https://github.com/sxvershenen/sovershenen-pizdets/releases/download/v4.006/SovershenenPizdetsV4-Playground.zip)
-
 ## Установка / Installation
 
 В меню шрифтов семейство называется **Sovershenen Pizdets**. При обновлении с 3.17 выберите замену установленного шрифта. / Install the variable TTF and replace the previous version when prompted.
